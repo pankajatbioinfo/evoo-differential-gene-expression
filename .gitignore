@@ -1,0 +1,13 @@
+# Analysis output and downloaded GEO data
+output/
+*.soft.gz
+*_series_matrix.txt.gz
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
