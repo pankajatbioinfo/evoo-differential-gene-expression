@@ -1,0 +1,14 @@
+pathway,entities_total,p_value,fdr,gene
+Transcriptional Regulation by E2F6,34,0.00875757,0.050419571,RYBP
+RUNX1 interacts with co-factors whose precise effect on RUNX1 targets is not known,37,0.009527833,0.050419571,RYBP
+Retrograde transport at the Trans-Golgi-Network,49,0.012604893,0.050419571,RABEPK
+Intra-Golgi and retrograde Golgi-to-ER traffic,206,0.052277816,0.105552448,RABEPK
+Transcriptional regulation by RUNX1,208,0.052776224,0.105552448,RYBP
+Neutrophil degranulation,480,0.118944333,0.15546488,PA2G4
+Membrane Trafficking,636,0.15546488,0.15546488,RABEPK
+Vesicle-mediated transport,762,0.184214443,0.184214443,RABEPK
+Innate Immune System,1201,0.279275642,0.279275642,PA2G4
+Generic Transcription Pathway,1258,0.291047674,0.291047674,RYBP
+RNA Polymerase II Transcription,1382,0.316212786,0.316212786,RYBP
+Gene expression (Transcription),1526,0.344680963,0.344680963,RYBP
+Immune System,2261,0.477747874,0.477747874,PA2G4
